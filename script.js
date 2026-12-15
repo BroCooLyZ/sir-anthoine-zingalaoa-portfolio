@@ -30,6 +30,9 @@ if (menuToggle && navLinks) {
 const year = document.querySelector("#current-year");
 if (year) year.textContent = new Date().getFullYear();
 
+const heroYear = document.querySelector("#hero-year");
+if (heroYear) heroYear.textContent = new Date().getFullYear();
+
 const contactForm = document.querySelector("#contact-form");
 if (contactForm) {
   contactForm.addEventListener("submit", (event) => {
