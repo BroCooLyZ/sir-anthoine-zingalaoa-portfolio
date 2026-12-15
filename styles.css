@@ -46,8 +46,8 @@ button, input, textarea { font: inherit; }
 .status-dot { display: inline-block; width: 6px; height: 6px; margin: 0 8px 1px 0; border-radius: 50%; background: var(--gold); box-shadow: 0 0 12px rgba(184, 155, 114, .7); }
 h1, h2, h3, h4, p { margin-top: 0; }
 h1, h2, h3, h4 { font-family: var(--display); }
-h1 { margin-bottom: 23px; font-size: clamp(52px, 6.5vw, 84px); font-weight: 500; line-height: 1.02; letter-spacing: -.075em; }
-.serif-accent { color: var(--gold); font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-style: italic; letter-spacing: -.065em; }
+h1 { margin-bottom: 23px; font-size: clamp(52px, 6.5vw, 84px); font-weight: 500; line-height: 1.02; letter-spacing: -.06em; }
+.serif-accent { color: var(--gold); font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-style: italic; letter-spacing: -.045em; }
 .hero-role { margin-bottom: 16px; color: #d3d0ca; font: 500 12px var(--display); }
 .hero-role span { padding: 0 6px; color: var(--gold); }
 .hero-intro { max-width: 470px; margin-bottom: 27px; color: var(--muted); font-size: 14px; }
@@ -66,14 +66,8 @@ h1 { margin-bottom: 23px; font-size: clamp(52px, 6.5vw, 84px); font-weight: 500;
 .hero-art::after { position: absolute; z-index: -2; width: min(310px, 75%); aspect-ratio: 1; content: ""; border: 1px solid rgba(184, 155, 114, .18); transform: rotate(45deg); }
 .art-orbit { position: absolute; z-index: -1; width: 385px; height: 170px; border: 1px solid rgba(184, 155, 114, .18); border-radius: 50%; transform: rotate(-42deg); }
 .orbit-two { transform: rotate(42deg); }
-.portrait-placeholder { position: relative; width: 250px; height: 330px; overflow: hidden; display: grid; place-items: center; border: 1px solid rgba(184, 155, 114, .38); background: radial-gradient(ellipse at 50% 30%, #4a4540 0, #292b2d 45%, #202225 75%); }
-.portrait-image { width: 100%; height: 100%; object-fit: cover; object-position: center; }
-.portrait-placeholder::before, .portrait-placeholder::after { position: absolute; width: 300px; height: 70px; content: ""; border: 1px solid rgba(184, 155, 114, .2); transform: rotate(-52deg); }
-.portrait-placeholder::after { transform: rotate(52deg); }
-.portrait-shape { position: absolute; top: 47px; width: 110px; height: 130px; display: grid; place-items: end center; border-radius: 55% 55% 42% 42%; background: linear-gradient(145deg, #777066, #373736 75%); box-shadow: 0 100px 0 25px #353533; opacity: .73; }
-.portrait-shape::before { position: absolute; top: 105px; left: 50%; width: 185px; height: 165px; content: ""; border-radius: 48% 48% 0 0; background: linear-gradient(120deg, #5b5750, #272829); transform: translateX(-50%); }
-.portrait-shape span { position: relative; z-index: 1; padding-bottom: 7px; color: rgba(234, 230, 223, .65); font: 600 11px var(--display); letter-spacing: .12em; }
-.portrait-note { position: absolute; right: 0; bottom: 17px; left: 0; color: rgba(234, 230, 223, .55); font-size: 8px; line-height: 1.5; letter-spacing: .13em; text-align: center; }
+.portrait-frame { position: relative; width: 250px; height: 330px; overflow: hidden; border: 1px solid rgba(184, 155, 114, .38); }
+.portrait-image { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; }
 .art-caption { position: absolute; right: -3px; bottom: 15px; left: -3px; display: flex; justify-content: space-between; color: #777c7a; font-size: 8px; letter-spacing: .1em; }
 .hero-index { position: absolute; top: 55px; right: 10px; color: var(--gold); font: 500 10px var(--display); line-height: 1.6; text-align: right; letter-spacing: .1em; }
 .hero-index span { color: #777c7a; }
