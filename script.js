@@ -16,6 +16,15 @@ if (menuToggle && navLinks) {
       navLinks.classList.remove("is-open");
     });
   });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && menuToggle.getAttribute("aria-expanded") === "true") {
+      menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.setAttribute("aria-label", "Open navigation");
+      navLinks.classList.remove("is-open");
+      menuToggle.focus();
+    }
+  });
 }
 
 const year = document.querySelector("#current-year");
